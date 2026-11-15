@@ -33,7 +33,7 @@ export function AdminSourceTable({ data }: { data: SourceTableData }) {
       <div className="mt-6 flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <AdminSearchForm action={source.href} query={query} />
         <a
-          href={`/api/admin/export?source=${source.id}`}
+          href={`/api/admin-portal/export?source=${source.id}`}
           className="inline-flex h-12 items-center justify-center rounded-[12px] border border-[#E0EAF1] bg-white px-5 text-[14px] font-medium text-[#233A4A] hover:bg-[#F7FAFC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#05AAFF]"
         >
           Export CSV

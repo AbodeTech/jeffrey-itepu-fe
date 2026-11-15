@@ -9,9 +9,9 @@ import { Button } from "@/components/ui/Button";
 
 const links = [
   { label: "Home", href: "/" },
-  { label: "Mentorship", href: "/learn" },
-  { label: "Real Estate University", href: "https://realestate-university.vercel.app/" },
   { label: "About", href: "/about" },
+  { label: "Mentorship", href: "/learn" },
+  { label: "Real Estate University", href: "https://www.realestateuniversity.ng/" },
   { label: "Foundation", href: "/foundation" },
   { label: "Book Jeff", href: "/book-jeff" },
   { label: "Contact", href: "/contact" },
@@ -21,6 +21,14 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const [hash, setHash] = useState("");
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     const syncHash = () => setHash(window.location.hash);
@@ -45,7 +53,13 @@ export function Navbar() {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 bg-transparent max-lg:border-b max-lg:border-[#E8E8E8] max-lg:bg-white">
+    <header
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-200 max-lg:border-[#E8E8E8] max-lg:bg-white ${
+        scrolled
+          ? "border-[#E8E8E8] bg-white/90 backdrop-blur-md"
+          : "border-transparent bg-transparent"
+      }`}
+    >
       <nav className="mx-auto flex max-w-[1320px] items-center justify-between px-6 py-4 sm:px-8 lg:px-10">
         <Link href="/" className="cursor-pointer">
           <Image src="/assets/icon.svg" alt="Logo" width={14} height={20} className="h-5 w-auto" />
@@ -69,7 +83,7 @@ export function Navbar() {
           ))}
         </ul>
         <div className="hidden lg:block">
-          <Link href="/ownership-network">
+          <Link href="/ownership-network#apply">
             <Button className="rounded-[12px] bg-[#05AAFF] px-5 py-2.5 text-[12px] text-white hover:bg-[#0499E5]">
               Join the Ownership Network
             </Button>
@@ -132,7 +146,7 @@ export function Navbar() {
               </ul>
 
               <div className="mt-auto">
-                <Link href="/ownership-network" onClick={() => setOpen(false)}>
+                <Link href="/ownership-network#apply" onClick={() => setOpen(false)}>
                   <Button className="w-full rounded-[14px] bg-[#05AAFF] py-3 text-[14px] text-white hover:bg-[#0499E5]">
                     Join the Ownership Network
                   </Button>

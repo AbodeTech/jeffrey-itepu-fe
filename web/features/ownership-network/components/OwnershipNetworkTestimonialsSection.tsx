@@ -12,13 +12,13 @@ type TestimonialItem = {
 
 const baseTestimonials: readonly TestimonialItem[] = [
   {
-    quote: "Before joining, I had interest but no structure. The training gave me clarity and direction",
+    quote: "Before joining, I had interest but no structure. The training gave me clarity and direction.",
     name: "Ayodeji Ojo",
     role: "Sales Associate",
     avatar: "/assets/ownership-testimonial-avatar-1.svg",
   },
   {
-    quote: "The system is organized. If you execute properly, the results follow",
+    quote: "The system is organised. If you execute properly, the results follow.",
     name: "Ayodeji Ojo",
     role: "Sales Associate",
     avatar: "/assets/ownership-testimonial-avatar-2.svg",

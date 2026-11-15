@@ -83,7 +83,7 @@ export function WebinarPropertyGap() {
           <div className="flex flex-col gap-2 sm:pl-16">
             <AnimatedNumber target={707} suffix="+" />
             <p className="max-w-xs font-sans text-sm leading-relaxed text-slate-500">
-              certified graduates across 4 cohorts and counting.
+              certified graduates across 5 cohorts and counting.
             </p>
           </div>
         </div>

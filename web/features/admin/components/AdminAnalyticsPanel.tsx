@@ -86,7 +86,7 @@ export function AdminAnalyticsPanel() {
     setError(null)
     try {
       const response = await fetch(
-        `/api/admin/stats/range?from=${encodeURIComponent(nextRange.from)}&to=${encodeURIComponent(nextRange.to)}`,
+        `/api/admin-portal/stats/range?from=${encodeURIComponent(nextRange.from)}&to=${encodeURIComponent(nextRange.to)}`,
       )
       const payload = (await response.json()) as RangeStats & { error?: string }
       if (!response.ok) {

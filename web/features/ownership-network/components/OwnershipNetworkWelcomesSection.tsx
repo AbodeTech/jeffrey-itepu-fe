@@ -2,8 +2,8 @@
 const welcomeItems = [
   "Licensed realtors",
   "Entry-level professionals ready to learn",
-  "Students and growth minded individuals",
-  "9-5 professionals seeking additional structured income",
+  "Students and growth-minded individuals",
+  "9–5 professionals seeking additional structured income",
   "Entrepreneurs expanding into real estate",
 ] as const;
 

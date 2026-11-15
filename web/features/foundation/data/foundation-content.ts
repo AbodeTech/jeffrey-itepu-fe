@@ -28,7 +28,7 @@ export const foundationHero = {
   title: "Leadership That Creates Opportunity.",
   paragraphs: [
     "Jeffrey Itepu believes that meaningful progress begins when people have access to the knowledge, support, and opportunities they need to thrive.",
-    "From community initiatives to youth development and rehabilitation programmes, his work reflects a belief that leadership should create opportunities beyond business and build a lasting impact in people's lives.",
+    "From community initiatives to youth development and rehabilitation programmes, his work reflects a belief that leadership should create opportunities beyond business and have a lasting impact in people's lives.",
   ],
   cta: { label: "Explore His Impact", href: "#community-impact" },
   imageSrc: "/images/landing/AUG_9388.png",
@@ -72,7 +72,7 @@ export const foundationBuildingCapacity: FoundationStoryBand = {
   id: "building-capacity",
   title: "Equip People to Shape Their Own Future.",
   paragraphs: [
-    "Jeffrey’s approach to impact goes beyond providing immediate support. It includes helping people develop the skills, confidence, and capacity to build a different future.",
+    "Jeffrey's approach to impact goes beyond providing immediate support. It includes helping people develop the skills, confidence, and capacity to build a different future.",
     "As Global Programmes Manager at OneAfricanChild Foundation, he managed project execution across Nigeria, Kenya, Cameroon, and Benin. His work contributed to programmes focused on education, youth development, and community empowerment.",
     "Through Enactus, he also worked on a prison rehabilitation initiative at Igbeba Prison, preparing inmates for reintegration into their communities through vocational skills, soft-skills training, and practical support.",
   ],

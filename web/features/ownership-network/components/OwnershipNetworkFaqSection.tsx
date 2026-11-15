@@ -10,7 +10,7 @@ const faqItems = [
       "No. The network is structured for both beginners and experienced professionals. You will follow clear onboarding and support systems.",
   },
   {
-    question: "Can I participate alongside a 9-5 job?",
+    question: "Can I participate alongside a 9–5 job?",
     answer:
       "Yes. Many associates begin part-time and grow with measurable routines designed to fit around existing work commitments.",
   },

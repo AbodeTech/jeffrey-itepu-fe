@@ -20,5 +20,5 @@ export function getRegisterHref(_hostname?: string): string {
 
 export function getHeroPortraitSrc(_hostname?: string): string {
   void _hostname
-  return "/about/about-hero-portrait.png"
+  return "/about/about-hero-portrait.webp"
 }

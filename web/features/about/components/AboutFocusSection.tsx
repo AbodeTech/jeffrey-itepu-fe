@@ -14,8 +14,8 @@ const focusItems: FocusItem[] = [
   },
   {
     iconSrc: "/assets/building.svg",
-    iconAlt: "Train & Invest in entrepreneurs for sustainable growth",
-    title: "Train & Invest in entrepreneurs for sustainable growth",
+    iconAlt: "Training and investing in entrepreneurs for sustainable growth",
+    title: "Training and investing in entrepreneurs for sustainable growth",
   },
   {
     iconSrc: "/assets/user-multiple.svg",

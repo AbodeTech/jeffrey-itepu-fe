@@ -1,7 +1,7 @@
 const testimonials = [
   {
     quote:
-      "My Abode Academy experience was very good. The one week training exposed me to the rudiments of land itself; plot sizes and necessary documentation when it comes to real estate or owning a property. The academy built a confidence in me to market, earn and own real estate and today I'm proud of what I do.",
+      "My Abode Academy experience was very good. The one week training exposed me to the rudiments of land itself; plot sizes and necessary documentation when it comes to real estate or owning a property. The academy built confidence in me to market, earn and own real estate and today I'm proud of what I do.",
     name: "Samuel Babatunde",
   },
   {

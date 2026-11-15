@@ -21,8 +21,8 @@ export function AboutMainSection() {
 
           <div className="relative z-10 w-full max-w-[520px] text-left md:mx-auto md:text-center lg:mx-0 lg:text-left">
             <p className="text-[15px] leading-[192%] text-[#505153] sm:text-[16px] md:text-[18px]">
-              <span className="font-normal">Jeffrey Itepu</span> is an
-              entrepreneur, business leader, and Co-Founder &amp; CEO of Abode, a
+              <span className="font-normal">Jeffrey Itepu</span>{" "}
+              is an entrepreneur, business leader, and Co-Founder &amp; CEO of Abode, a
               pioneering social community leveraging technology to expand access
               to property ownership across Africa.
             </p>
@@ -38,7 +38,7 @@ export function AboutMainSection() {
 
             <p className="mt-6 text-[15px] leading-[192%] text-[#505153] sm:text-[16px] md:text-[18px]">
               <span className="ml-2 md:ml-0 lg:ml-2">
-                For Jeffrey, democratizing real estate ownership is more than a
+                For Jeffrey, democratising real estate ownership is more than a
                 business objective. It is a commitment to building systems that
                 empower individuals, strengthen communities, and create
                 opportunities that endure across generations.
@@ -51,7 +51,7 @@ export function AboutMainSection() {
         <div className="flex justify-center lg:justify-end">
           <div className="relative w-full max-w-[560px] bg-white">
             <Image
-              src="/about/about-main-section.png"
+              src="/about/about-main-section.webp"
               alt="Jeffrey Itepu presenting in a meeting with Abode branding on screen"
               width={620}
               height={775}

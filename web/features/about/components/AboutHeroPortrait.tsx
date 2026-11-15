@@ -15,7 +15,7 @@ export function AboutHeroPortrait({ variant }: AboutHeroPortraitProps) {
       <div className="relative z-10 mx-auto aspect-3/4 w-full max-w-[min(92vw,440px)] px-5 pb-8 sm:max-w-[min(92vw,500px)] sm:pb-10 md:max-w-[min(88vw,460px)] md:pb-10 lg:hidden">
         <div className="relative h-full min-h-[260px] w-full sm:min-h-[300px]">
           <Image
-            src="/about/about-hero-portrait.png"
+            src="/about/about-hero-portrait.webp"
             alt="Jeffrey Itepu"
             fill
             className="object-contain object-bottom"
@@ -34,7 +34,7 @@ export function AboutHeroPortrait({ variant }: AboutHeroPortraitProps) {
     >
       <div className="relative h-full w-full">
         <Image
-          src="/about/about-hero-portrait.png"
+          src="/about/about-hero-portrait.webp"
           alt=""
           fill
           className="object-contain object-bottom-right"

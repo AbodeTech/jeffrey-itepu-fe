@@ -85,7 +85,7 @@ export function Footer() {
                 </li>
                 <li className="text-[16px] leading-[145%] text-[#505153]">
                   <Link
-                    href="https://realestate-university.vercel.app/"
+                    href="https://www.realestateuniversity.ng/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="transition hover:text-[#05AAFF]"
@@ -124,7 +124,7 @@ export function Footer() {
           </div>
         </div>
 
-        <p className="mt-12 text-[14px] text-[#505153]">© 2025 Jeffrey Itepu</p>
+        <p className="mt-12 text-[14px] text-[#505153]">© 2026 Jeffrey Itepu</p>
         <p className="mt-8 max-w-full text-[14px] leading-[170%] text-[#505153]">
           Jeffrey Itepu is a real estate entrepreneur and Co-Founder & CEO of
           Abode. He is also a co-founder of Acquest Properties Limited. The

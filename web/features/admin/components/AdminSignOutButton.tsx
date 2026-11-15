@@ -11,8 +11,8 @@ export function AdminSignOutButton() {
     }
     setPending(true)
     try {
-      await fetch("/api/admin/logout", { method: "POST" })
-      window.location.assign("/admin")
+      await fetch("/api/admin-portal/logout", { method: "POST" })
+      window.location.assign("/admin-portal")
     } finally {
       setPending(false)
     }

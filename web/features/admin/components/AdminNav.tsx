@@ -6,7 +6,7 @@ import { useState } from "react"
 import { ADMIN_SOURCES } from "../catalog"
 import { cn } from "@/lib/utils"
 
-const links = [{ href: "/admin", label: "Overview" }, ...ADMIN_SOURCES.map((source) => ({ href: source.href, label: source.label }))]
+const links = [{ href: "/admin-portal", label: "Overview" }, ...ADMIN_SOURCES.map((source) => ({ href: source.href, label: source.label }))]
 
 export function AdminNav() {
   const pathname = usePathname()

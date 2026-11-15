@@ -5,6 +5,7 @@ import { SectionWrapper } from "@/components/SectionWrapper";
 import { useState } from "react";
 import PhoneInput from "react-phone-number-input";
 import { useBookJeffContactForm } from "../hooks/use-book-jeff-contact-form";
+import { BookJeffSpeakingGallery } from "./BookJeffSpeakingGallery";
 
 const fieldClass =
   "h-[48px] w-full rounded-[12px] border border-[#DCE0E7] bg-transparent px-3 text-[14px] text-[#3F434A] outline-none placeholder:text-[#B1B6BF] transition focus:border-[#05AAFF]";
@@ -71,14 +72,7 @@ export function BookJeffContactSection() {
           <div className="flex flex-col items-stretch gap-8 lg:flex-row lg:items-center lg:gap-12">
             <div className="w-full lg:w-1/2">
               <div className="relative h-[320px] w-full sm:h-[420px] md:h-[500px] lg:h-[640px] xl:h-[701px]">
-                <Image
-                  src="/assets/peace.png"
-                  alt="Jeffrey Itepu"
-                  fill
-                  className="rounded-2xl object-cover"
-                  sizes="(max-width: 1024px) 100vw, (max-width: 1280px) 50vw, 563px"
-                  priority
-                />
+                <BookJeffSpeakingGallery />
               </div>
             </div>
 
@@ -121,7 +115,7 @@ export function BookJeffContactSection() {
 
                     <div>
                       <label htmlFor="book-jeff-organization" className={labelClass} style={{ fontFamily: "var(--font-delight)" }}>
-                        Organization / Company Name
+                        Organisation / Company Name
                       </label>
                       <input
                         id="book-jeff-organization"
@@ -338,7 +332,7 @@ export function BookJeffContactSection() {
                   Speaking request submitted
                 </h4>
                 <p className="mt-1 text-sm text-[#6C7881]" style={{ fontFamily: "var(--font-delight)" }}>
-                  The team will reach out to you on next steps
+                  The team will reach out to you about next steps
                 </p>
               </div>
             </div>

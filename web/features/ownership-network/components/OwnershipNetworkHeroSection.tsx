@@ -17,7 +17,7 @@ export function OwnershipNetworkHeroSection() {
 
         <div className="mx-auto mt-4 max-w-[1073px] sm:mt-5">
           <Image
-            src="/assets/career-hero.png"
+            src="/assets/career-hero.webp"
             alt="Ownership Network collage of community members"
             width={1073}
             height={370}
@@ -32,13 +32,13 @@ export function OwnershipNetworkHeroSection() {
           style={{ fontFamily: "var(--font-delight)" }}
         >
           The Ownership Network is a structured community designed to train, develop, and reward real
-          estate professionals. Whether you work a 9-5, run a business, or are starting fresh, it
+          estate professionals. Whether you work a 9–5, run a business, or are starting fresh, it
           provides a clear pathway to grow responsibly within defined systems.
         </p>
 
         <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
           <Link
-            href="/ownership-network"
+            href="#apply"
             className="inline-flex h-[48px] items-center justify-center gap-2 rounded-[16px] bg-[#05AAFF] px-6 text-[14px] font-medium text-white transition hover:bg-[#0499E5]"
             style={{ fontFamily: "var(--font-delight)" }}
           >
@@ -50,7 +50,7 @@ export function OwnershipNetworkHeroSection() {
             className="inline-flex h-[48px] items-center justify-center rounded-[16px] border border-[#8EC8FF] bg-transparent px-8 text-[14px] font-medium text-[#233A4A] transition hover:bg-[#F3F9FF]"
             style={{ fontFamily: "var(--font-delight)" }}
           >
-            See who can join
+            See Who Can Join
           </Link>
         </div>
       </div>

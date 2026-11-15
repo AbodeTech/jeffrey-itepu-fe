@@ -1,11 +1,13 @@
 /**
- * Staff PIN gate for /admin.
+ * Staff PIN gate for /admin-portal.
  *
  * ADMIN_PIN — shared staff PIN (never NEXT_PUBLIC).
- * ADMIN_SESSION_SECRET — optional HMAC key; if omitted, derived from ADMIN_PIN
- * plus a fixed pepper so the PIN is never sent to the browser.
+ * ADMIN_SESSION_SECRET — HMAC key for the session cookie. Required in production:
+ * without it the admin is treated as unconfigured and nobody can sign in. In
+ * development only, a key derived from ADMIN_PIN is used so local setup stays simple.
+ * Generate one with: node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"
  *
- * Cookie path is `/` so /admin pages and /api/admin routes both receive it.
+ * Cookie path is `/` so /admin-portal pages and /api/admin-portal routes both receive it.
  * Changing ADMIN_PIN invalidates existing sessions (fingerprint is bound into the HMAC).
  */
 
@@ -17,7 +19,10 @@ function getAdminPin(): string {
 }
 
 export function isAdminPinConfigured(): boolean {
-  return getAdminPin().length > 0
+  if (getAdminPin().length === 0) {
+    return false
+  }
+  return Boolean(process.env.ADMIN_SESSION_SECRET) || process.env.NODE_ENV !== "production"
 }
 
 function getSigningSecret(): string {
@@ -96,7 +101,7 @@ export async function createSessionValue(): Promise<string> {
 }
 
 export async function isValidSessionValue(value: string | undefined): Promise<boolean> {
-  if (!value || !getAdminPin()) {
+  if (!value || !isAdminPinConfigured()) {
     return false
   }
   const parts = value.split(".")

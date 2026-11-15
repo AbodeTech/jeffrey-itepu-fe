@@ -5,35 +5,35 @@ const memberExperienceItems = [
     title: "Structured Training",
     description:
       "Learn documentation, client positioning, disciplined sales processes, and long-term strategy.",
-    image: "/assets/structured-training.png",
+    image: "/assets/structured-training.webp",
     imageAlt: "Ownership network training audience",
   },
   {
     title: "Performance-Based Rewards",
     description:
-      "Members are recognized and rewarded based on measurable performance.",
-    image: "/assets/pbr.png",
+      "Members are recognised and rewarded based on measurable performance.",
+    image: "/assets/pbr.webp",
     imageAlt: "Member receiving performance reward",
   },
   {
     title: "Global Exposure",
     description:
-      "Top-performing members have traveled to destinations such as Qatar and Rwanda as part of structured recognition initiatives.",
-    image: "/assets/global-exposure.png",
+      "Top-performing members have travelled to destinations such as Qatar and Rwanda as part of structured recognition initiatives.",
+    image: "/assets/global-exposure.webp",
     imageAlt: "Global exposure moment in Qatar",
   },
   {
-    title: "Access to Organized Opportunities",
+    title: "Access to Organised Opportunities",
     description:
       "Operate within coordinated property platforms aligned with defined systems.",
-    image: "/assets/aoo.png",
+    image: "/assets/aoo.webp",
     imageAlt: "Members holding ownership signs",
   },
   {
     title: "Community Support",
     description:
       "Work within a network that values accountability, clarity, and growth.",
-    image: "/assets/community-support.png",
+    image: "/assets/community-support.webp",
     imageAlt: "Community group photo",
   },
 ] as const;

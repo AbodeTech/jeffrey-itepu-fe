@@ -112,7 +112,7 @@ export default function RegisterPage() {
             Registration
           </span>
           <p className="mt-2 font-sans text-sm text-[#505153]">
-            Master Class — {MASTER_CLASS_EVENT_DATE}. We&apos;ll reach out within 24–48 hours.
+            Masterclass — {MASTER_CLASS_EVENT_DATE}. We&apos;ll reach out within 24–48 hours.
           </p>
         </div>
 

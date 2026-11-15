@@ -6,7 +6,7 @@ import {
   OwnershipNetworkAssociatesGallerySection,
   OwnershipNetworkFaqSection,
   OwnershipNetworkGrowthStructureSection,
-  OwnershipNetworkJoinFormSection,
+  OwnershipNetworkApplySection,
   OwnershipNetworkMembersExperienceSection,
   OwnershipNetworkHeroSection,
   OwnershipNetworkInsideNetworkSection,
@@ -51,7 +51,7 @@ export default function OwnershipNetworkPage() {
           <OwnershipNetworkAssociatesGallerySection />
           <OwnershipNetworkInsideNetworkSection />
           <OwnershipNetworkFaqSection />
-          <OwnershipNetworkJoinFormSection />
+          <OwnershipNetworkApplySection />
           <OwnershipNetworkGrowthStructureSection />
           <ContactSection />
         </div>

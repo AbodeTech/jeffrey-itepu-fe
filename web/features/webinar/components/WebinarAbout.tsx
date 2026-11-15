@@ -73,10 +73,10 @@ export function WebinarAbout() {
               At Abode, we believe sales is more than persuasion — it is leadership, influence,
               value creation, and wealth building. Abode Webinar was created to raise a new
               generation of sales professionals who are skilled, ethical, financially intelligent,
-              and wealth-driven but value-focused.
+              and driven by both wealth and value.
             </p>
             <p className="font-sans text-xl font-light leading-relaxed text-slate-600">
-              Abode Webinar is our biggest edition yet. One day. Real knowledge. Zero pressure. Walk
+              Abode Webinar is our biggest edition yet. Two days. Real knowledge. Zero pressure. Walk
               away knowing exactly how to build wealth through real estate — starting from where you
               are right now.
             </p>

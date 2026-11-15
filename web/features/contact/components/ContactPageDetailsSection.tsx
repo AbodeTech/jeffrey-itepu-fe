@@ -60,7 +60,7 @@ export function ContactPageDetailsSection() {
                   className="text-[16px] font-medium uppercase tracking-[0.02em] text-[#84868C]"
                   style={{ fontFamily: "var(--font-delight)" }}
                 >
-                  Email or Speaking Engagements
+                  Email for Speaking Engagements
                 </p>
                 <a
                   href="mailto:Jeffofficeadmin@gmail.com"
@@ -115,7 +115,7 @@ export function ContactPageDetailsSection() {
                     type="text"
                     value={formData.firstName}
                     onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
-                    placeholder="Enter your full name"
+                    placeholder="Enter your first name"
                     className="h-[48px] w-full rounded-[12px] border border-[#DCE0E7] bg-transparent px-3 text-[14px] text-[#3F434A] outline-none placeholder:text-[#B1B6BF] focus:border-[#05AAFF]"
                     style={{ fontFamily: "var(--font-delight)" }}
                   />
@@ -127,7 +127,7 @@ export function ContactPageDetailsSection() {
                     type="text"
                     value={formData.lastName}
                     onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
-                    placeholder="Enter company name"
+                    placeholder="Enter your last name"
                     className="h-[48px] w-full rounded-[12px] border border-[#DCE0E7] bg-transparent px-3 text-[14px] text-[#3F434A] outline-none placeholder:text-[#B1B6BF] focus:border-[#05AAFF]"
                     style={{ fontFamily: "var(--font-delight)" }}
                   />
@@ -176,7 +176,7 @@ export function ContactPageDetailsSection() {
                     className="h-[48px] w-full appearance-none rounded-[12px] border border-[#DCE0E7] bg-transparent px-3 pr-10 text-[14px] text-[#7E838C] outline-none focus:border-[#05AAFF]"
                     style={{ fontFamily: "var(--font-delight)" }}
                   >
-                    <option value="">Select format.</option>
+                    <option value="">Select a reason</option>
                     {contactReasons.map((reason) => (
                       <option key={reason} value={reason}>
                         {reason}

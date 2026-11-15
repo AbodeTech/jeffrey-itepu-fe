@@ -48,7 +48,7 @@ export function AdminPinGate({ configured }: { configured: boolean }) {
     setPending(true)
     setError("")
     try {
-      const response = await fetch("/api/admin/login", {
+      const response = await fetch("/api/admin-portal/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ pin: value }),
@@ -58,7 +58,7 @@ export function AdminPinGate({ configured }: { configured: boolean }) {
         fail(result.error || "That PIN is incorrect. Try again.")
         return
       }
-      window.location.assign("/admin")
+      window.location.assign("/admin-portal")
     } catch {
       fail("Network error. Check your connection and try again.")
     }

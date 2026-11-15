@@ -52,7 +52,7 @@ export function WebinarRegisterCTA() {
         </div>
 
         <h2 className="mt-8 font-[family-name:var(--font-display)] text-5xl font-bold tracking-tight text-white md:text-6xl lg:text-7xl">
-          <span className="block">Watch out for</span>
+          <span className="block">Look out for</span>
           <span className="block">the next</span>
           <span className="block">Abode Academy.</span>
         </h2>

@@ -25,7 +25,7 @@ export function OwnershipNetworkGrowthStructureSection() {
       <div className="relative left-1/2 mt-2 w-screen -translate-x-1/2 overflow-hidden">
         <article className="relative h-[184px] w-screen sm:h-[248px] lg:h-[320px]">
           <Image
-            src="/assets/growth.png"
+            src="/assets/growth.webp"
             alt="Ownership network growth collage"
             fill
             className="object-contain object-bottom -translate-y-5 scale-[1.32] sm:-translate-y-7 lg:-translate-y-9"

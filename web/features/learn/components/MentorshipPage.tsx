@@ -29,11 +29,11 @@ export function MentorshipPage() {
       <section className="px-3 pt-20 sm:px-5">
         <div className="relative mx-auto min-h-[64svh] max-w-[1400px] overflow-hidden rounded-[28px] md:min-h-[72svh]">
           <Image
-            src="/assets/reu-wide-hd.png"
+            src="/images/speaking/learn-hero.webp"
             alt={u.imageAlt}
             fill
             priority
-            className="object-cover object-[center_28%]"
+            className="object-cover object-[center_35%]"
             sizes="100vw"
           />
           <div
@@ -109,7 +109,7 @@ export function MentorshipPage() {
       <section className="relative mt-24 overflow-hidden md:mt-40 md:min-h-[88svh]">
         <div className="relative aspect-[4/3] w-full md:absolute md:inset-0 md:aspect-auto">
           <Image
-            src="/assets/speaks-on.png"
+            src="/assets/speaks-on.webp"
             alt={s.imageAlt}
             fill
             className="object-cover object-[78%_top]"

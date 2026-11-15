@@ -19,7 +19,7 @@ export const mentorshipUniversity = {
   paragraphs: [
     ["Real estate is more than land and buildings. It is knowledge, people, and the systems that make lasting ownership possible."],
     [
-      "Through his real estate university, Jeffrey Itepu shares practical knowledge, mentors emerging professionals, and helps people understand the opportunities within the real estate industry. His approach goes beyond teaching. He invests in people, supports promising businesses, and helps turn ideas into systems that can grow.",
+      "Through his Real Estate University, Jeffrey Itepu shares practical knowledge, mentors emerging professionals, and helps people understand the opportunities within the real estate industry. His approach goes beyond teaching. He invests in people, supports promising businesses, and helps turn ideas into systems that can grow.",
     ],
     [
       "Jeff believes that when you empower a person with the right knowledge, support, and opportunities, you give them the tools to transform their world.",
@@ -33,11 +33,11 @@ export const mentorshipUniversity = {
   ] satisfies Paragraph[],
   cta: {
     label: "Explore the Real Estate University",
-    href: "https://realestate-university.vercel.app/",
+    href: "https://www.realestateuniversity.ng/",
     external: true,
   } satisfies Cta,
   imageSrc: "/assets/reu.png",
-  imageAlt: "Jeffrey Itepu seated at the Real Estate University set",
+  imageAlt: "Jeffrey Itepu speaking on stage, gesturing as he makes a point",
 } as const;
 
 /** 2 · Mentorship and close-door training */
@@ -73,7 +73,7 @@ export const mentorshipSpeak = {
     ["Whether it's a keynote, leadership conversation, or industry event, Jeff brings a perspective centred on building for the long term."],
   ] satisfies Paragraph[],
   cta: { label: "Invite Jeff to Speak", href: "/book-jeff" } satisfies Cta,
-  imageSrc: "/assets/book-jeff.png",
+  imageSrc: "/assets/book-jeff.webp",
   imageAlt: "Jeffrey Itepu speaking on stage",
 } as const;
 

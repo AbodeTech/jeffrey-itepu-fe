@@ -8,19 +8,22 @@ import { cn } from "@/lib/utils";
 
 const slides = [
   {
-    src: "/assets/reu-wide-hd.png",
+    src: "/images/speaking/speaking-5.jpg",
     alt: "Jeffrey speaking at Wealth Festival",
-    caption: "Wealth Festival'25 Talk",
+    caption: "Wealth Festival '26 Talk",
+    position: "92% 50%",
   },
   {
-    src: "/about/about-overlay.png",
+    src: "/images/speaking/speaking-1.jpg",
     alt: "Jeffrey speaking on stage",
     caption: "Leadership Platform",
+    position: "100% 50%",
   },
   {
     src: "/about/about-main.png",
     alt: "Jeffrey presenting",
     caption: "Community Session",
+    position: "50% 50%",
   },
 ] as const;
 
@@ -100,6 +103,7 @@ export function BookJeffPastEngagementsSection() {
                     alt={slides[index].alt}
                     fill
                     className="rounded-[12px] object-cover"
+                    style={{ objectPosition: slides[index].position }}
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 800px"
                     priority={index === 0}
                     quality={100}

@@ -6,11 +6,5 @@ export { OwnershipNetworkTestimonialsSection } from "./components/OwnershipNetwo
 export { OwnershipNetworkAssociatesGallerySection } from "./components/OwnershipNetworkAssociatesGallerySection";
 export { OwnershipNetworkInsideNetworkSection } from "./components/OwnershipNetworkInsideNetworkSection";
 export { OwnershipNetworkFaqSection } from "./components/OwnershipNetworkFaqSection";
-export { OwnershipNetworkJoinFormSection } from "./components/OwnershipNetworkJoinFormSection";
+export { OwnershipNetworkApplySection } from "./components/OwnershipNetworkApplySection";
 export { OwnershipNetworkGrowthStructureSection } from "./components/OwnershipNetworkGrowthStructureSection";
-export { useOwnershipNetworkJoinForm } from "./hooks/use-ownership-network-join-form";
-export {
-  initialOwnershipNetworkJoinFormValues,
-  isOwnershipNetworkJoinFormValid,
-  ownershipNetworkChannels,
-} from "./schemas/ownership-network-join-form.schema";

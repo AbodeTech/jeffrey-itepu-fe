@@ -21,7 +21,7 @@ export function BookJeffHeroSection() {
         <div className="grid min-w-0 items-center gap-10 sm:gap-12 xl:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] xl:gap-12 2xl:gap-14">
           <div className="order-2 min-w-0 xl:order-1">
             <Image
-              src="/assets/book-jeff.png"
+              src="/assets/book-jeff.webp"
               alt="Jeffrey Itepu"
               width={573}
               height={490}

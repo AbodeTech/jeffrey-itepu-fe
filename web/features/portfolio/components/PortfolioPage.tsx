@@ -30,7 +30,7 @@ export function PortfolioPage() {
                       width={54}
                       height={13}
                       className="mx-1 inline-block align-middle"
-                    />{" "}
+                    />,{" "}
                     a pioneering social community leveraging technology to expand access to property
                     ownership across Africa.
                   </p>
@@ -47,18 +47,22 @@ export function PortfolioPage() {
                 <div className="relative mx-auto h-[260px] w-full max-w-[min(100%,500px)] min-w-0 sm:h-[300px] md:h-[320px] lg:sticky lg:top-28 lg:h-[340px]">
                   <div className="absolute right-0 top-0 h-[200px] w-[min(72%,250px)] overflow-hidden rounded-[8px] sm:h-[230px] sm:w-[250px] md:h-[240px] md:w-[270px] lg:h-[250px] lg:w-[290px]">
                     <Image
-                      src="/about/about-main.png"
-                      alt="Jeffrey presenting at a desk"
+                      src="/images/speaking/speaking-4.jpg"
+                      alt="Jeffrey speaking on stage at a conference"
                       fill
+                      sizes="(max-width: 1024px) 270px, 290px"
                       className="object-cover"
+                      style={{ objectPosition: "50% 42%" }}
                     />
                   </div>
                   <div className="absolute bottom-0 left-[8%] z-20 h-[140px] w-[140px] overflow-hidden rounded-[8px] sm:left-[44px] sm:h-[172px] sm:w-[172px] md:h-[188px] md:w-[188px] lg:h-[198px] lg:w-[198px]">
                     <Image
-                      src="/about/about-overlay.png"
-                      alt="Jeffrey speaking on stage"
+                      src="/about/about-main.png"
+                      alt="Jeffrey presenting at a desk"
                       fill
+                      sizes="(max-width: 1024px) 190px, 200px"
                       className="object-cover"
+                      style={{ objectPosition: "50% 25%" }}
                     />
                   </div>
                 </div>
@@ -214,7 +218,7 @@ export function PortfolioPage() {
                 <div className="">
                   <div className="overflow-hidden rounded-[12px] border border-dashed border-[#E1E1E1]">
                     <Image
-                      src="/ownership/ownership-ledger.png"
+                      src="/ownership/ownership-ledger.webp"
                       alt="Community members with Abode placards"
                       width={509}
                       height={513}

@@ -9,7 +9,7 @@ type GalleryItem = {
 
 const galleryItems: readonly GalleryItem[] = [
   {
-    src: "/assets/associate-gallery-1.png",
+    src: "/assets/associate-gallery-1.webp",
     alt: "Associate in Qatar at heritage building",
     widthClass: "w-[292px]",
     heightClass: "h-[340px]",
@@ -21,13 +21,13 @@ const galleryItems: readonly GalleryItem[] = [
     heightClass: "h-[306px]",
   },
   {
-    src: "/assets/associate-gallery-3.png",
+    src: "/assets/associate-gallery-3.webp",
     alt: "Associate in Qatar at waterfront",
     widthClass: "w-[332px]",
     heightClass: "h-[392px]",
   },
   {
-    src: "/assets/associate-gallery-1.png",
+    src: "/assets/associate-gallery-1.webp",
     alt: "Associate in Qatar at heritage building duplicate",
     widthClass: "w-[292px]",
     heightClass: "h-[340px]",
@@ -66,7 +66,7 @@ export function OwnershipNetworkAssociatesGallerySection() {
                 />
               </div>
               <p className={`font-serif font-bold mt-2 text-center text-[34px] leading-none text-[#233A4A]`}>
-                Associate in Qatar&apos;2025
+                Associate in Qatar, 2025
               </p>
             </article>
           ))}

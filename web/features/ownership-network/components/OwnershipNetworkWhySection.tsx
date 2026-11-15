@@ -22,7 +22,7 @@ export function OwnershipNetworkWhySection() {
               style={{ fontFamily: "var(--font-agrandir)" }}
             >
               <span className="block">Why this network</span>
-              <span className={`font-serif font-bold mt-1 block text-[#FF4F01]`}>exist</span>
+              <span className={`font-serif font-bold mt-1 block text-[#FF4F01]`}>exists</span>
             </h2>
 
             <div
@@ -38,13 +38,13 @@ export function OwnershipNetworkWhySection() {
                 Members operate within defined systems, receive structured guidance, and grow
                 through measurable execution.
               </p>
-              <p>This is organized opportunity.</p>
+              <p>This is organised opportunity.</p>
             </div>
           </div>
 
           <div className="relative mx-auto w-full max-w-[560px] lg:mx-0 lg:justify-self-end">
             <Image
-              src="/assets/founder.png"
+              src="/assets/founder.webp"
               alt="Founder Jeffrey Itepu"
               width={559}
               height={658}

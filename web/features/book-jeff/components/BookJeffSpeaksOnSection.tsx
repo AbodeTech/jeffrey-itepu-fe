@@ -14,7 +14,7 @@ export function BookJeffSpeaksOnSection() {
       <div className="relative w-full">
         <div className="relative min-h-[100svh] w-full sm:min-h-screen">
           <Image
-            src="/assets/speaks-on.png"
+            src="/assets/speaks-on.webp"
             alt="Jeffrey speaking at a conference"
             fill
             className="object-cover object-top"

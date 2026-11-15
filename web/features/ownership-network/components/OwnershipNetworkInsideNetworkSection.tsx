@@ -2,19 +2,22 @@ import Image from "next/image";
 
 const insideNetworkCards = [
   {
-    image: "/assets/reu.png",
-    title: "Wealth Festival'25 Talk",
-    alt: "Associate sharing experience at Wealth Festival",
+    image: "/images/speaking/speaking-4.jpg",
+    title: "Wealth Festival '26 Talk",
+    alt: "Jeffrey Itepu speaking on stage at the Wealth Festival",
+    position: "50% 40%",
   },
   {
-    image: "/assets/reu.png",
-    title: "Wealth Festival'25 Talk",
-    alt: "Associate sharing growth journey in network",
+    image: "/images/speaking/speaking-1.jpg",
+    title: "Wealth Festival '26 Talk",
+    alt: "Jeffrey Itepu speaking from the podium in a packed auditorium",
+    position: "90% 50%",
   },
   {
-    image: "/assets/reu.png",
-    title: "Wealth Festival'25 Talk",
-    alt: "Associate sharing network execution story",
+    image: "/images/speaking/speaking-5.jpg",
+    title: "Wealth Festival '26 Talk",
+    alt: "Jeffrey Itepu addressing the audience from the podium",
+    position: "92% 50%",
   },
 ] as const;
 
@@ -49,6 +52,7 @@ export function OwnershipNetworkInsideNetworkSection() {
                 alt={card.alt}
                 fill
                 className="object-cover"
+                style={{ objectPosition: card.position }}
                 sizes="(max-width: 640px) 78vw, (max-width: 1024px) 45vw, 406px"
               />
 

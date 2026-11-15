@@ -4,7 +4,7 @@ import { heroBannerSrc } from "@/lib/landing-images";
 import { MASTER_CLASS_EVENT_DATE } from "@/lib/event";
 
 export const metadata: Metadata = {
-  title: "Abode Webinar | Advanced Realtor Certification Program",
+  title: "Abode Webinar | Advanced Realtor Certification Programme",
   description:
     "Learn the strategy to earn more consistently in 2026 through real estate. Registration is free.",
   alternates: {

@@ -4,7 +4,19 @@ import { useEffect } from "react"
 import Link from "next/link"
 import { Analytics } from "@/lib/analytics"
 
-export function SuccessContent() {
+type SuccessContentProps = {
+  heading?: string
+  message?: string
+  shareText?: string
+}
+
+export function SuccessContent({
+  heading = "Registration received.",
+  message = "Your registration has been submitted. We'll reach out within 24–48 hours.",
+  shareText = "I just registered with Jeffrey Itepu — real estate community in Lagos!",
+}: SuccessContentProps) {
+  const encodedShareText = encodeURIComponent(shareText)
+
   useEffect(() => {
     Analytics.successPageView()
   }, [])
@@ -31,11 +43,11 @@ export function SuccessContent() {
       </div>
 
       <h1 className="font-[family-name:var(--font-agrandir)] text-3xl font-bold tracking-tight text-[#233a4a] md:text-5xl">
-        Registration received.
+        {heading}
       </h1>
 
       <p className="mx-auto mt-4 max-w-md font-sans text-base leading-relaxed text-[#4E545B]">
-        {"Your registration has been submitted. We'll reach out within 24–48 hours."}
+        {message}
       </p>
 
       <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
@@ -70,7 +82,7 @@ export function SuccessContent() {
         </p>
         <div className="mt-4 flex items-center justify-center gap-4">
           <a
-            href="https://twitter.com/intent/tweet?text=I%20just%20registered%20with%20Jeffrey%20Itepu%20%E2%80%94%20real%20estate%20community%20in%20Lagos!"
+            href={`https://twitter.com/intent/tweet?text=${encodedShareText}`}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => Analytics.shareClicked()}
@@ -80,7 +92,7 @@ export function SuccessContent() {
           </a>
           <span className="text-[#E0EAF1]">|</span>
           <a
-            href="https://wa.me/?text=I%20just%20registered%20with%20Jeffrey%20Itepu%20%E2%80%94%20real%20estate%20community%20in%20Lagos!"
+            href={`https://wa.me/?text=${encodedShareText}`}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => Analytics.shareClicked()}
