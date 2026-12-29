@@ -4,7 +4,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { ChevronDown } from "lucide-react";
+import { Fragment, useEffect, useState } from "react";
 import { Button } from "@/components/ui/Button";
 
 const links = [
@@ -16,6 +17,14 @@ const links = [
   { label: "Book Jeff", href: "/book-jeff" },
   { label: "Contact", href: "/contact" },
 ];
+
+const estateLinks = [
+  { label: "Aviation City", href: "/aviation-city" },
+  { label: "Camelot", href: "/camelot" },
+];
+
+/** Estates sit after Mentorship in both the desktop bar and the mobile menu. */
+const ESTATES_AFTER = "/learn";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -38,6 +47,7 @@ export function Navbar() {
   }, []);
 
   const isExternal = (href: string) => href.startsWith("http");
+  const estatesActive = estateLinks.some((estate) => estate.href === pathname);
 
   const isActive = (href: string) => {
     if (isExternal(href)) {
@@ -66,25 +76,52 @@ export function Navbar() {
         </Link>
         <ul className="hidden items-center gap-9 lg:flex">
           {links.map((item) => (
-            <li
-              key={item.href}
-              className={`text-[12px] transition ${isActive(item.href) ? "text-[#05AAFF]" : "text-[#5A5A5A] hover:text-[#05AAFF]"}`}
-            >
-              <Link
-                href={item.href}
-                className="cursor-pointer"
-                {...(isExternal(item.href)
-                  ? { target: "_blank", rel: "noopener noreferrer" }
-                  : {})}
+            <Fragment key={item.href}>
+              <li
+                className={`text-[12px] transition ${isActive(item.href) ? "text-[#05AAFF]" : "text-[#5A5A5A] hover:text-[#05AAFF]"}`}
               >
-                {item.label}
-              </Link>
-            </li>
+                <Link
+                  href={item.href}
+                  className="cursor-pointer"
+                  {...(isExternal(item.href)
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
+                >
+                  {item.label}
+                </Link>
+              </li>
+              {item.href === ESTATES_AFTER && (
+                <li className="group relative text-[12px]">
+                  <button
+                    type="button"
+                    aria-haspopup="true"
+                    className={`inline-flex cursor-pointer items-center gap-1 transition ${estatesActive ? "text-[#05AAFF]" : "text-[#5A5A5A] hover:text-[#05AAFF]"}`}
+                  >
+                    Estates
+                    <ChevronDown aria-hidden className="h-3 w-3 transition-transform group-focus-within:rotate-180 group-hover:rotate-180" />
+                  </button>
+                  <div className="invisible absolute left-1/2 top-full z-10 -translate-x-1/2 pt-3 opacity-0 transition-[opacity,visibility] duration-200 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                    <ul className="w-[180px] rounded-[12px] border border-[#E8E8E8] bg-white p-1.5 shadow-[0_14px_34px_-12px_rgba(16,37,54,0.3)]">
+                      {estateLinks.map((estate) => (
+                        <li key={estate.href}>
+                          <Link
+                            href={estate.href}
+                            className={`block rounded-[8px] px-3 py-2 text-[13px] transition ${pathname === estate.href ? "bg-[#E8F2FC] text-[#0072B0]" : "text-[#294256] hover:bg-[#F3F7FA] hover:text-[#0072B0]"}`}
+                          >
+                            {estate.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </li>
+              )}
+            </Fragment>
           ))}
         </ul>
         <div className="hidden lg:block">
           <Link href="/ownership-network#apply">
-            <Button className="rounded-[12px] bg-[#05AAFF] px-5 py-2.5 text-[12px] text-white hover:bg-[#0499E5]">
+            <Button className="rounded-[12px] bg-[#05AAFF] px-5 py-2.5 text-[12px] text-[#0F2433] hover:bg-[#0499E5]">
               Join the Ownership Network
             </Button>
           </Link>
@@ -124,30 +161,54 @@ export function Navbar() {
                 </button>
               </div>
 
-              <ul className="mt-10 flex flex-col gap-6">
+              <ul className="mt-10 flex min-h-0 flex-col gap-6 overflow-y-auto">
                 {links.map((item) => (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      onClick={() => setOpen(false)}
-                      className={`block rounded-[10px] px-3 py-2 text-[30px] leading-[140%] transition ${
-                        isActive(item.href)
-                          ? "bg-[#E8F2FC] text-[#05AAFF]"
-                          : "text-[#294256] hover:text-[#05AAFF]"
-                      }`}
-                      {...(isExternal(item.href)
-                        ? { target: "_blank", rel: "noopener noreferrer" }
-                        : {})}
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
+                  <Fragment key={item.href}>
+                    <li>
+                      <Link
+                        href={item.href}
+                        onClick={() => setOpen(false)}
+                        className={`block rounded-[10px] px-3 py-2 text-[30px] leading-[140%] transition ${
+                          isActive(item.href)
+                            ? "bg-[#E8F2FC] text-[#05AAFF]"
+                            : "text-[#294256] hover:text-[#05AAFF]"
+                        }`}
+                        {...(isExternal(item.href)
+                          ? { target: "_blank", rel: "noopener noreferrer" }
+                          : {})}
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                    {item.href === ESTATES_AFTER && (
+                      <li>
+                        <span className="block px-3 py-2 text-[30px] leading-[140%] text-[#294256]">Estates</span>
+                        <ul className="mt-1 flex flex-col gap-1 pl-6">
+                          {estateLinks.map((estate) => (
+                            <li key={estate.href}>
+                              <Link
+                                href={estate.href}
+                                onClick={() => setOpen(false)}
+                                className={`block rounded-[10px] px-3 py-1.5 text-[20px] leading-[140%] transition ${
+                                  pathname === estate.href
+                                    ? "bg-[#E8F2FC] text-[#05AAFF]"
+                                    : "text-[#294256] hover:text-[#05AAFF]"
+                                }`}
+                              >
+                                {estate.label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </li>
+                    )}
+                  </Fragment>
                 ))}
               </ul>
 
               <div className="mt-auto">
                 <Link href="/ownership-network#apply" onClick={() => setOpen(false)}>
-                  <Button className="w-full rounded-[14px] bg-[#05AAFF] py-3 text-[14px] text-white hover:bg-[#0499E5]">
+                  <Button className="w-full rounded-[14px] bg-[#05AAFF] py-3 text-[14px] text-[#0F2433] hover:bg-[#0499E5]">
                     Join the Ownership Network
                   </Button>
                 </Link>

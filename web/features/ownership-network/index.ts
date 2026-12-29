@@ -1,10 +1,1 @@
-export { OwnershipNetworkHeroSection } from "./components/OwnershipNetworkHeroSection";
-export { OwnershipNetworkWhySection } from "./components/OwnershipNetworkWhySection";
-export { OwnershipNetworkMembersExperienceSection } from "./components/OwnershipNetworkMembersExperienceSection";
-export { OwnershipNetworkWelcomesSection } from "./components/OwnershipNetworkWelcomesSection";
-export { OwnershipNetworkTestimonialsSection } from "./components/OwnershipNetworkTestimonialsSection";
-export { OwnershipNetworkAssociatesGallerySection } from "./components/OwnershipNetworkAssociatesGallerySection";
-export { OwnershipNetworkInsideNetworkSection } from "./components/OwnershipNetworkInsideNetworkSection";
-export { OwnershipNetworkFaqSection } from "./components/OwnershipNetworkFaqSection";
-export { OwnershipNetworkApplySection } from "./components/OwnershipNetworkApplySection";
-export { OwnershipNetworkGrowthStructureSection } from "./components/OwnershipNetworkGrowthStructureSection";
+export { OwnershipNetworkAnnualPage } from "./components/OwnershipNetworkAnnualPage";

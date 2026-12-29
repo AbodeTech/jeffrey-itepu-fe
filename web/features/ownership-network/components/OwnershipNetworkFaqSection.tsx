@@ -1,103 +1,75 @@
 "use client";
 
+import { Plus } from "lucide-react";
 import { useState } from "react";
-import Image from "next/image";
+import { AnnualChapterHead, AnnualFolio } from "@/features/annual";
+import { cn } from "@/lib/utils";
+import { ownershipNotes, ownershipOpening } from "../data/ownership-network-content";
 
-const faqItems = [
-  {
-    question: "Do I need experience?",
-    answer:
-      "No. The network is structured for both beginners and experienced professionals. You will follow clear onboarding and support systems.",
-  },
-  {
-    question: "Can I participate alongside a 9–5 job?",
-    answer:
-      "Yes. Many associates begin part-time and grow with measurable routines designed to fit around existing work commitments.",
-  },
-  {
-    question: "How do earnings work?",
-    answer:
-      "Earnings are tied to defined opportunities and verified execution, with performance tracked inside the network structure.",
-  },
-  {
-    question: "Is training included?",
-    answer:
-      "Yes. Training is a core part of the network and covers positioning, communication, process flow, and execution standards.",
-  },
-  {
-    question: "How are rewards earned?",
-    answer:
-      "Rewards are based on practical outcomes and accountability. Consistent performance unlocks increasing opportunities.",
-  },
-] as const;
-
+/** The back matter: notes answering the questions people ask before they apply. */
 export function OwnershipNetworkFaqSection() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { title, intro, items } = ownershipNotes;
 
   return (
-    <section className="w-full bg-white py-14 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,600px)_minmax(0,1fr)] lg:gap-12">
-          <div className="w-full justify-self-start text-left!">
-            <h2
-              className="w-full text-left! text-[56px] font-bold leading-[104%] tracking-[-0.03em] text-[#233A4A] sm:text-[64px] lg:text-[68px]"
-              style={{ fontFamily: "var(--font-agrandir)" }}
-            >
-              <span className="block text-left! lg:whitespace-nowrap">Frequently Asked</span>
-              <span className={`font-serif font-bold mt-1 block text-left! text-[#FF4F01]`}>Questions</span>
-            </h2>
+    <section id="notes" className="scroll-mt-20 bg-white">
+      <div className="mx-auto max-w-[1320px] px-4 pb-10 pt-20 sm:px-6 sm:pt-24 lg:px-10 lg:pt-28">
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
+        <div className="min-w-0">
+          <AnnualChapterHead title={title} />
+          <p className="mt-6 max-w-[40ch] text-[17px] leading-[1.7] text-[var(--annual-ink-soft)]">{intro}</p>
+        </div>
 
-            <p
-              className="mt-4 max-w-[430px] text-left! text-[20px] leading-[150%] text-[#505153] sm:text-[22px] lg:text-[32px]"
-              style={{ fontFamily: "var(--font-delight)" }}
-            >
-              Answers to common questions about joining and operating within the ownership network.
-            </p>
-          </div>
+        <ol className="border-t border-[var(--annual-ink)]">
+          {items.map((item, index) => {
+            const isOpen = openIndex === index;
+            const panelId = `ownership-note-${index}`;
 
-          <div>
-            {faqItems.map((item, index) => {
-              const isOpen = openIndex === index;
-
-              return (
-                <article key={item.question} className="border-b border-[#E2E3E8] py-4 sm:py-5">
+            return (
+              <li key={item.question} className="border-b border-[var(--annual-rule)]">
+                <h3>
                   <button
                     type="button"
                     onClick={() => setOpenIndex(isOpen ? null : index)}
-                    className="flex w-full cursor-pointer items-start justify-between gap-4 text-left"
                     aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    className="group grid w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-4 py-5 text-left"
                   >
-                    <span className="text-[18px] leading-[130%] text-[#505153]" style={{ fontFamily: "var(--font-delight)" }}>
+                    <span
+                      className="text-[18px] leading-[1.25] tracking-[-0.01em] text-[var(--annual-ink)] transition-colors group-hover:text-[var(--annual-blue-text)] sm:text-[21px]"
+                      style={{ fontFamily: "var(--font-agrandir)", fontWeight: 700 }}
+                    >
                       {item.question}
                     </span>
-
-                    <Image
-                      src="/assets/ownership-faq-plus.svg"
-                      alt=""
-                      aria-hidden
-                      width={24}
-                      height={24}
-                      className={`mt-0.5 h-6 w-6 shrink-0 transition-transform duration-200 ${isOpen ? "rotate-45" : "rotate-0"}`}
-                    />
-                  </button>
-
-                  <div
-                    className={`overflow-hidden transition-[max-height,opacity] duration-300 ease-out ${
-                      isOpen ? "max-h-[220px] opacity-100" : "max-h-0 opacity-0"
-                    }`}
-                  >
-                    <p
-                      className="pr-8 pt-3 text-[16px] leading-[165%] text-[#6A6C73] sm:text-[17px] lg:text-[20px]"
-                      style={{ fontFamily: "var(--font-delight)" }}
+                    <span
+                      className={cn(
+                        "flex h-9 w-9 items-center justify-center rounded-full border transition-[transform,background-color,border-color,color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]",
+                        isOpen
+                          ? "rotate-45 border-[var(--annual-ink)] bg-[var(--annual-ink)] text-white"
+                          : "border-[var(--annual-rule)] text-[var(--annual-ink)]"
+                      )}
                     >
-                      {item.answer}
-                    </p>
+                      <Plus aria-hidden className="h-4 w-4" strokeWidth={2} />
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  id={panelId}
+                  className={cn(
+                    "grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]",
+                    isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                  )}
+                >
+                  <div className="overflow-hidden">
+                    <p className="max-w-[60ch] pb-6 pr-12 text-[16px] leading-[1.7] text-[var(--annual-ink-soft)]">{item.answer}</p>
                   </div>
-                </article>
-              );
-            })}
-          </div>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
         </div>
+        <AnnualFolio publication={ownershipOpening.masthead.title} chapter="Notes" page="iii" className="mt-20 lg:mt-24" />
       </div>
     </section>
   );

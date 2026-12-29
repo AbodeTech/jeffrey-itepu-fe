@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# impeccable: decision previews, review screenshots and hook cache are working files
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/hook.cache.json

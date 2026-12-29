@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "title": "Design System: The Ownership Annual and The Listing",
+  "extensions": {
+    "scope": "Two scoped worlds. The Ownership Annual applies under the .annual wrapper on /ownership-network only. The Listing applies under the .estate wrapper on /aviation-city and /camelot only. Home, about, foundation, book-jeff, learn, webinar and admin are outside both; Navbar and Footer are shared incumbent chrome.",
+    "worlds": {
+      "annual": { "wrapper": ".annual", "routes": ["/ownership-network"], "tokenPrefix": "annual-" },
+      "listing": { "wrapper": ".estate", "routes": ["/aviation-city", "/camelot"], "tokenPrefix": "estate-" }
+    },
+    "colorMeta": {
+      "annual-ink": { "role": "neutral", "displayName": "Ink (Annual)", "canonical": "#102536", "tonalRamp": ["#08131c", "#102536", "#1b3a52", "#2d5170", "#4b6e8b", "#7895ad", "#adc1d2", "#e3ebf1"] },
+      "annual-ink-soft": { "role": "neutral", "displayName": "Soft Ink (Annual)", "canonical": "#4b5d6b", "tonalRamp": ["#1d252b", "#2e3a43", "#3d4c58", "#4b5d6b", "#677a88", "#8a9aa6", "#b4c0c9", "#e2e7eb"] },
+      "annual-mute": { "role": "neutral", "displayName": "Margin Grey", "canonical": "#5b6b78", "tonalRamp": ["#232a2f", "#36404a", "#4e5c67", "#5b6b78", "#8796a1", "#a6b2bb", "#c7d0d6", "#e8ecef"] },
+      "annual-table": { "role": "neutral", "displayName": "Table", "canonical": "#e9eef2", "tonalRamp": ["#26313a", "#3f4d58", "#5f6f7c", "#8494a1", "#a9b7c2", "#c9d4dc", "#e9eef2", "#f6f8fa"] },
+      "annual-page": { "role": "neutral", "displayName": "Page (Annual)", "canonical": "#ffffff", "tonalRamp": ["#262626", "#474747", "#6b6b6b", "#919191", "#b5b5b5", "#d6d6d6", "#efefef", "#ffffff"] },
+      "annual-rule": { "role": "neutral", "displayName": "Hairline (Annual)", "canonical": "#d5dee5", "tonalRamp": ["#232d35", "#3b4b57", "#5a6e7d", "#7f93a2", "#a5b5c1", "#d5dee5", "#e6ecf0", "#f4f7f9"] },
+      "annual-blue": { "role": "primary", "displayName": "Abode Blue (Annual)", "canonical": "#05aaff", "tonalRamp": ["#00253a", "#00446b", "#0072b0", "#0499e5", "#05aaff", "#5cc6ff", "#a8e0ff", "#e6f6ff"] },
+      "annual-blue-text": { "role": "primary", "displayName": "Deep Print Blue (Annual)", "canonical": "#0072b0", "tonalRamp": ["#00253a", "#003a5c", "#005686", "#0072b0", "#2f93cf", "#6cb6e3", "#acd6f0", "#e5f2fa"] },
+      "annual-orange": { "role": "secondary", "displayName": "Signal Orange", "canonical": "#ff4f01", "tonalRamp": ["#3d1300", "#6b2100", "#a03100", "#c73d00", "#ff4f01", "#ff8247", "#ffb592", "#ffe8dd"] },
+      "annual-lounge": { "role": "neutral", "displayName": "Lounge", "canonical": "#0d1c28", "tonalRamp": ["#0d1c28", "#162a39", "#22394b", "#3c5466", "#5d7586", "#8399a9", "#a9bccb", "#e1e9ef"] },
+      "annual-lounge-soft": { "role": "neutral", "displayName": "Lounge Mist", "canonical": "#a9bccb", "tonalRamp": ["#26313a", "#3c4d5a", "#57697a", "#76899a", "#90a4b4", "#a9bccb", "#cad6df", "#eef2f5"] },
+      "estate-ink": { "role": "neutral", "displayName": "Ink (Listing)", "canonical": "#102536", "tonalRamp": ["#08131c", "#102536", "#1b3a52", "#2d5170", "#4b6e8b", "#7895ad", "#adc1d2", "#e3ebf1"] },
+      "estate-ink-soft": { "role": "neutral", "displayName": "Soft Ink (Listing)", "canonical": "#4b5d6b", "tonalRamp": ["#1d252b", "#2e3a43", "#3d4c58", "#4b5d6b", "#677a88", "#8a9aa6", "#b4c0c9", "#e2e7eb"] },
+      "estate-mute": { "role": "neutral", "displayName": "Listing Grey", "canonical": "#5b6b78", "tonalRamp": ["#1e2429", "#2f3840", "#44515c", "#5b6b78", "#788794", "#9aa6b0", "#c1c9d0", "#e9edf0"] },
+      "estate-rule": { "role": "neutral", "displayName": "Hairline (Listing)", "canonical": "#d5dee5", "tonalRamp": ["#232d35", "#3b4b57", "#5a6e7d", "#7f93a2", "#a5b5c1", "#d5dee5", "#e6ecf0", "#f4f7f9"] },
+      "estate-hairline": { "role": "neutral", "displayName": "Fine Hairline", "canonical": "#e6ecf2", "tonalRamp": ["#242d36", "#3d4b58", "#5d6f80", "#8194a5", "#a7b6c4", "#cbd6e0", "#e6ecf2", "#f5f8fa"] },
+      "estate-wash": { "role": "neutral", "displayName": "Wash", "canonical": "#f4f7f9", "tonalRamp": ["#262d32", "#404c55", "#617079", "#86959f", "#aab6be", "#cdd6dc", "#e6ecf0", "#f4f7f9"] },
+      "estate-page": { "role": "neutral", "displayName": "Page (Listing)", "canonical": "#ffffff", "tonalRamp": ["#262626", "#474747", "#6b6b6b", "#919191", "#b5b5b5", "#d6d6d6", "#efefef", "#ffffff"] },
+      "estate-blue": { "role": "primary", "displayName": "Abode Blue (Listing)", "canonical": "#05aaff", "tonalRamp": ["#00253a", "#00446b", "#0072b0", "#0499e5", "#05aaff", "#5cc6ff", "#a8e0ff", "#e6f6ff"] },
+      "estate-blue-hover": { "role": "primary", "displayName": "Abode Blue Hover", "canonical": "#0499e5", "tonalRamp": ["#00233a", "#003f66", "#0066a0", "#0499e5", "#2fb2f5", "#6fcaf8", "#ade2fb", "#e5f6fe"] },
+      "estate-blue-text": { "role": "primary", "displayName": "Deep Print Blue (Listing)", "canonical": "#0072b0", "tonalRamp": ["#00253a", "#003a5c", "#005686", "#0072b0", "#2f93cf", "#6cb6e3", "#acd6f0", "#e5f2fa"] },
+      "estate-orange-text": { "role": "secondary", "displayName": "Burnt Orange", "canonical": "#c73d00", "tonalRamp": ["#3a1200", "#5e1d00", "#8f2c00", "#c73d00", "#e8621f", "#f28f5e", "#f8bf9f", "#fdeadf"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display (Annual)", "purpose": "The opening spread's title, one per page." },
+      "headline": { "displayName": "Headline (Annual)", "purpose": "Chapter titles; blue-field titles run slightly larger." },
+      "title": { "displayName": "Title (Annual)", "purpose": "Caption plates and estate-index links; contents rows and pull quotes at 17-22px." },
+      "body": { "displayName": "Body (Annual)", "purpose": "Chapter text at 42-52ch. Delight has one weight; never bold it." },
+      "label": { "displayName": "Label (Annual)", "purpose": "Mastheads, running feet, captions, data headers. Never above a title." },
+      "folio": { "displayName": "Folio (Annual)", "purpose": "Page numbers and contents numbers, tabular figures." },
+      "listing-display": { "displayName": "Listing Display", "purpose": "The estate name, once per page; the closing title at clamp 2-2.9rem." },
+      "listing-section": { "displayName": "Listing Section", "purpose": "Section titles under an ink rule; 26px on phones, 30px from sm." },
+      "listing-price": { "displayName": "Listing Price", "purpose": "The price-card figure, always rendered through EstatePrice." },
+      "listing-fact": { "displayName": "Listing Fact", "purpose": "Facts-row values; document names at 16px." },
+      "listing-body": { "displayName": "Listing Body", "purpose": "Overview and section text at 62ch; rows 15px, meta 13-14px." },
+      "listing-label": { "displayName": "Listing Label", "purpose": "Facts-row terms and plot-table column headers only." }
+    },
+    "shadows": [
+      { "name": "open-book", "value": "0 30px 60px -20px rgba(16,37,54,0.28), 0 2px 0 rgba(16,37,54,0.05)", "purpose": "Annual: the opening spread on the table." },
+      { "name": "loose-print", "value": "0 22px 40px -12px rgba(16,37,54,0.38), 0 2px 6px rgba(16,37,54,0.12)", "purpose": "Annual: every white-bordered print." },
+      { "name": "floating-portrait", "value": "0 28px 50px -18px rgba(4,52,86,0.55)", "purpose": "Annual: member portraits and the quote card on the blue field." },
+      { "name": "portrait-tag", "value": "0 10px 22px -8px rgba(4,52,86,0.45)", "purpose": "Annual: white pill tags under portraits." },
+      { "name": "framed-on-wall", "value": "0 30px 50px -16px rgba(0,0,0,0.6)", "purpose": "Annual: lounge salon frames." },
+      { "name": "invitation-card", "value": "0 40px 80px -20px rgba(0,0,0,0.65)", "purpose": "Annual: the white card holding the form in the lounge." },
+      { "name": "rail", "value": "0 14px 34px -12px rgba(16,37,54,0.35)", "purpose": "Annual: floating chapter rail." },
+      { "name": "price-card", "value": "0 24px 50px -22px rgba(16,37,54,0.32)", "purpose": "Listing: the sticky price card." },
+      { "name": "photo-count-chip", "value": "0 8px 20px -8px rgba(16,37,54,0.45)", "purpose": "Listing: the View all N photos chip on the lead gallery tile." }
+    ],
+    "motion": [
+      { "name": "plane-drift", "value": "framer-motion useScroll offset ['start end','end start'], y from -distance/2 to distance/2, distance -20 to -110px", "purpose": "Annual's one motion idea: prints, portraits and frames drift against the scroll. Still under prefers-reduced-motion." },
+      { "name": "ease-settle", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Shared settle curve: Annual chapter-rail reveal; Listing price settle-in and phone-bar slide." },
+      { "name": "estate-price-in", "value": "320ms ease-settle; from opacity 0, translateY(6px), blur(3px) to none", "purpose": "Listing: the price-card figure settles in when the plot size changes. No animation under prefers-reduced-motion." },
+      { "name": "estate-bar-slide", "value": "transform 300ms ease-settle, translateY(100%) to 0", "purpose": "Listing: phone reserve bar appears once the price card has scrolled above the viewport." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px", "purpose": "Listing: gallery shows four tiles; plots become a table; facts row goes four-up." },
+      { "name": "lg", "value": "1024px", "purpose": "Annual spreads become two pages. Listing: two-row gallery with the fifth tile hidden, sticky price card in a 400px column, phone bar removed." },
+      { "name": "xl", "value": "1280px", "purpose": "Annual chapter rail appears." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Contents List (Annual)",
+      "kind": "nav",
+      "refersTo": "contents-action-chip",
+      "description": "The Annual opening spread's table of contents; the last row is the primary action.",
+      "html": "<nav class=\"ds-contents\"><a class=\"ds-row\" href=\"#\"><span class=\"ds-num\">01</span><span class=\"ds-t\">Qatar &amp; Rwanda</span><span class=\"ds-note\">Recognition trips</span></a><a class=\"ds-row\" href=\"#\"><span class=\"ds-num\">05</span><span class=\"ds-t\">The car</span><span class=\"ds-note\">Top associate</span></a><a class=\"ds-row ds-action\" href=\"#\"><span class=\"ds-num\">06</span><span class=\"ds-t\">Your chapter</span><span class=\"ds-chip\">Apply to join &rarr;</span></a></nav>",
+      "css": ".ds-contents { border-top: 1px solid #d5dee5; background: #fff; } .ds-row { display: grid; grid-template-columns: 2.25rem 1fr auto; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #e6ecf0; color: #102536; text-decoration: none; transition: color .2s; } .ds-row:hover { color: #0072b0; } .ds-row:focus-visible { outline: 2px solid #0072b0; outline-offset: 3px; border-radius: 6px; } .ds-num { font-family: Agrandir, sans-serif; font-size: 12px; color: #5b6b78; font-variant-numeric: tabular-nums; } .ds-t { font-family: Agrandir, sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.01em; } .ds-note { font-family: Delight, sans-serif; font-size: 12px; color: #5b6b78; } .ds-action { color: #0072b0; } .ds-chip { padding: 6px 14px; border-radius: 999px; background: #102536; color: #fff; font-family: Delight, sans-serif; font-size: 12px; transition: background-color .2s; } .ds-action:hover .ds-chip { background: #0072b0; }"
+    },
+    {
+      "name": "Loose Print (Annual)",
+      "kind": "card",
+      "refersTo": "print",
+      "description": "White-bordered photographic print, slightly tilted, with a tracked caption.",
+      "html": "<figure class=\"ds-print\"><div class=\"ds-print-win\"></div><figcaption>P. 01 &middot; Qatar</figcaption></figure>",
+      "css": ".ds-print { width: 200px; margin: 0; padding: 12px 12px 14px; background: #fff; transform: rotate(-3deg); box-shadow: 0 22px 40px -12px rgba(16,37,54,0.38), 0 2px 6px rgba(16,37,54,0.12); } .ds-print-win { aspect-ratio: 4/5; background: linear-gradient(160deg,#a8c6db,#e9eef2); } .ds-print figcaption { margin-top: 10px; font-family: Delight, sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; color: #4b5d6b; }"
+    },
+    {
+      "name": "Photo-Pending Mount (Annual)",
+      "kind": "custom",
+      "description": "Holds the place of a client photo not yet supplied; reads as an empty album mount.",
+      "html": "<div class=\"ds-pending\" role=\"img\" aria-label=\"Photo coming soon: The car\"><span class=\"ds-pending-frame\"></span><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16 5h6\"/><path d=\"M19 2v6\"/><path d=\"M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/></svg><span class=\"ds-pending-label\">The car<br>photo coming</span></div>",
+      "css": ".ds-pending { position: relative; width: 240px; aspect-ratio: 4/5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center; background: #eef2f5; color: #5b6b78; } .ds-pending-frame { position: absolute; inset: 12px; border: 1px dashed #c3cfd8; } .ds-pending-label { position: relative; max-width: 22ch; font-family: Delight, sans-serif; font-size: 11px; line-height: 1.6; text-transform: uppercase; letter-spacing: 0.16em; }"
+    },
+    {
+      "name": "Folio (Annual)",
+      "kind": "custom",
+      "description": "Page foot of every Annual chapter: running foot left, page number right. Where chapter numbering lives.",
+      "html": "<div class=\"ds-folio\"><span>The Ownership Annual &middot; Qatar &amp; Rwanda</span><span class=\"ds-folio-p\">p. 01</span></div>",
+      "css": ".ds-folio { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding-top: 16px; border-top: 1px solid #d5dee5; font-family: Delight, sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 0.2em; color: #5b6b78; font-variant-numeric: tabular-nums; } .ds-folio-p { font-family: Agrandir, sans-serif; font-size: 13px; text-transform: none; letter-spacing: normal; color: #4b5d6b; white-space: nowrap; }"
+    },
+    {
+      "name": "Chapter Rail (Annual)",
+      "kind": "nav",
+      "refersTo": "chapter-rail-active",
+      "description": "Floating contents tab (xl+) marking the chapter being read.",
+      "html": "<nav class=\"ds-rail\"><a href=\"#\">01</a><a href=\"#\" class=\"ds-on\">02 <span>Prize nights</span></a><a href=\"#\">03</a></nav>",
+      "css": ".ds-rail { display: inline-flex; flex-direction: column; gap: 2px; padding: 6px; border-radius: 14px; background: rgba(255,255,255,0.95); box-shadow: 0 14px 34px -12px rgba(16,37,54,0.35); } .ds-rail a { padding: 6px 10px; border-radius: 10px; font-family: Agrandir, sans-serif; font-size: 11px; color: #4b5d6b; text-decoration: none; font-variant-numeric: tabular-nums; transition: background-color .2s; } .ds-rail a:hover { background: #eef3f6; } .ds-rail a:focus-visible { outline: 2px solid #0072b0; outline-offset: 3px; } .ds-rail a.ds-on { background: #102536; color: #fff; } .ds-rail a span { font-family: Delight, sans-serif; font-size: 12px; margin-left: 6px; }"
+    },
+    {
+      "name": "Reserve Button (Listing)",
+      "kind": "button",
+      "refersTo": "listing-cta",
+      "description": "The Listing's one Abode Blue control: Reserve on AbodeFlex, ink text, never white.",
+      "html": "<a class=\"ds-reserve\" href=\"#\">Reserve on AbodeFlex <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-reserve { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 24px; border-radius: 12px; background: #05aaff; color: #102536; font-family: Delight, sans-serif; font-size: 16px; text-decoration: none; transition: background-color .2s; } .ds-reserve:hover { background: #0499e5; } .ds-reserve:focus-visible { outline: 2px solid #0072b0; outline-offset: 3px; }"
+    },
+    {
+      "name": "Site Inspection Button (Listing)",
+      "kind": "button",
+      "refersTo": "listing-secondary",
+      "description": "Bordered white alternative action: Book a site inspection.",
+      "html": "<a class=\"ds-inspect\" href=\"#\">Book a site inspection</a>",
+      "css": ".ds-inspect { display: inline-flex; align-items: center; justify-content: center; height: 44px; padding: 0 24px; border: 1px solid #d5dee5; border-radius: 12px; background: #fff; color: #102536; font-family: Delight, sans-serif; font-size: 14px; text-decoration: none; transition: border-color .2s; } .ds-inspect:hover { border-color: #102536; } .ds-inspect:focus-visible { outline: 2px solid #0072b0; outline-offset: 3px; }"
+    },
+    {
+      "name": "Price Card (Listing)",
+      "kind": "card",
+      "refersTo": "price-card",
+      "description": "Sticky white card: native radios as a segmented size picker; the price settles in on change. The naira sign is drawn SVG.",
+      "html": "<div class=\"ds-price-card\"><p class=\"ds-pc-meta\">500 sqm plots from</p><p class=\"ds-pc-price\"><svg role=\"img\" aria-label=\"&#8358;\" viewBox=\"0 0 76 70\" fill=\"currentColor\" style=\"height:0.72em;width:auto;margin-right:0.06em\"><rect x=\"9\" y=\"0\" width=\"13\" height=\"70\"/><rect x=\"54\" y=\"0\" width=\"13\" height=\"70\"/><polygon points=\"9,0 23,0 67,70 53,70\"/><rect x=\"0\" y=\"23\" width=\"76\" height=\"7\"/><rect x=\"0\" y=\"39\" width=\"76\" height=\"7\"/></svg>[&mdash;]</p><fieldset class=\"ds-seg\"><legend class=\"ds-sr\">Plot size</legend><label><input type=\"radio\" name=\"ds-size\" checked><span>500</span></label><label><input type=\"radio\" name=\"ds-size\"><span>1,000</span></label><label><input type=\"radio\" name=\"ds-size\"><span>1,500</span></label><label><input type=\"radio\" name=\"ds-size\"><span>3,000</span></label></fieldset><a class=\"ds-pc-cta\" href=\"#\">Reserve on AbodeFlex</a><p class=\"ds-pc-fine\">Payment plan: [Outright or instalments]. Purchases complete on abodeflex.ng.</p></div>",
+      "css": ".ds-price-card { width: 340px; padding: 20px; border: 1px solid #e6ecf2; border-radius: 16px; background: #fff; color: #102536; box-shadow: 0 24px 50px -22px rgba(16,37,54,0.32); font-family: Delight, sans-serif; } .ds-pc-meta { margin: 0; font-size: 13px; color: #5b6b78; } .ds-pc-price { margin: 4px 0 0; font-family: Agrandir, sans-serif; font-weight: 700; font-size: 34px; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; } .ds-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .ds-seg { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; margin: 16px 0 0; padding: 0; border: 0; } .ds-seg label { position: relative; cursor: pointer; } .ds-seg input { position: absolute; opacity: 0; width: 1px; height: 1px; } .ds-seg span { display: flex; height: 40px; align-items: center; justify-content: center; border: 1px solid #d5dee5; border-radius: 10px; font-size: 13px; font-variant-numeric: tabular-nums; transition: border-color .2s, background-color .2s, color .2s; } .ds-seg label:hover span { border-color: #102536; } .ds-seg input:checked + span { border-color: #102536; background: #102536; color: #fff; } .ds-seg input:focus-visible + span { outline: 2px solid #0072b0; outline-offset: 2px; } .ds-pc-cta { display: flex; height: 48px; margin-top: 16px; align-items: center; justify-content: center; border-radius: 12px; background: #05aaff; color: #102536; font-size: 16px; text-decoration: none; transition: background-color .2s; } .ds-pc-cta:hover { background: #0499e5; } .ds-pc-cta:focus-visible { outline: 2px solid #0072b0; outline-offset: 3px; } .ds-pc-fine { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid #e6ecf2; font-size: 12px; line-height: 1.5; color: #5b6b78; }"
+    },
+    {
+      "name": "Status Chip (Listing)",
+      "kind": "chip",
+      "refersTo": "listing-chip",
+      "description": "Full-pill status and certification marks beside the estate name.",
+      "html": "<ul class=\"ds-chips\"><li>Batch one allocated</li><li>LASRERA</li><li class=\"ds-chip-ink\">REDAN</li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; } .ds-chips li { padding: 6px 14px; border: 1px solid #d5dee5; border-radius: 999px; background: #fff; color: #102536; font-family: Delight, sans-serif; font-size: 13px; } .ds-chips li.ds-chip-ink { border-color: #102536; }"
+    },
+    {
+      "name": "Facts Row (Listing)",
+      "kind": "custom",
+      "description": "Key facts between two ink rules: tracked label term over an Agrandir value; unknowns stay bracketed.",
+      "html": "<dl class=\"ds-facts\"><div><dt>Plot sizes</dt><dd>500&ndash;3,000 sqm</dd></div><div><dt>Gateway Airport</dt><dd>[&mdash; min]</dd></div><div><dt>Title</dt><dd>[Confirm]</dd></div><div><dt>Status</dt><dd>Allocating</dd></div></dl>",
+      "css": ".ds-facts { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); margin: 0; border-top: 1px solid #102536; border-bottom: 1px solid #102536; } .ds-facts div { padding: 16px 0; } .ds-facts dt { font-family: Delight, sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 0.16em; color: #5b6b78; } .ds-facts dd { margin: 4px 0 0; font-family: Agrandir, sans-serif; font-weight: 700; font-size: 19px; color: #102536; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Ownership Annual (with The Listing for estates)",
+    "overview": "The site carries two scoped worlds. Each was chosen by the user for its own surface, and neither leaks into the other.\n\nThe Ownership Annual (/ownership-network only, under the .annual wrapper). The Ownership Network is presented as a glossy members' annual lying open on a cool table. Every reward is a chapter. The book is white pages on a pale blue-grey ground, with deep ink type at book-title scale. Photographs run full-bleed to the page edge, and loose white-bordered prints are laid across the seams. The book's own apparatus (running head, contents list, page-foot folios) does the navigating, so no labels need to shout over the titles. Three grounds give the book its rhythm. Page and table carry the chapters. A drenched Abode-blue field is the chapter divider, with members floating on it as rounded portraits. The deep-ink members' lounge is the close: a salon hang of framed moments, with a white invitation card holding the application form. Orange marks the one word that matters per spread. There is one motion idea: prints and portraits sit on their own planes and drift against the scroll.\n\nThe Listing (/aviation-city and /camelot, under the .estate wrapper). An estate is presented as a premium property listing, the format Nigerian buyers already use to shop for land online: a photo gallery, a facts row and a price card, done with more care than the portals. It is a white page with ink text and hairline rules. Agrandir names the estate and its sections, and Delight carries the reading. The page leads with a gallery (five tiles, four at desktop), and a sticky white price card rises into the gallery's corner. In that card, a segmented size picker updates the price in place. The Listing deliberately refuses the Annual's chapter structure: no folios, no prints, no drift.\n\nScope. Home, about, foundation, book-jeff, learn, webinar and admin are outside both worlds and keep the site's incumbent look. The shared Navbar and Footer are incumbent site chrome that sit above and below both worlds. They are not components of either world.\n\nShared ground. Both worlds use the same ink (#102536), Abode Blue as a surface only, Deep Print Blue for blue text on white, the Agrandir 700 / Delight 400 pairing, a 2px Deep Print Blue focus ring at a 3px offset, and the same revert-layer reset.",
+    "keyCharacteristics": [
+      "Annual: white pages (#ffffff) on a cool table (#e9eef2), with numbering kept in folios and the contents list, never over a title.",
+      "Annual: three grounds in order (page/table chapters, blue-field divider, ink lounge close), and scroll-linked plane drift as the only motion.",
+      "Listing: a white page with hairline rules, a gallery (five tiles, four at desktop), a facts row and a sticky price card with a size picker.",
+      "Listing: one blue action with ink text (\"Reserve on AbodeFlex\"), with \"Book a site inspection\" as the bordered alternative.",
+      "Both: ink text, never pure black. Agrandir 700 for titles, Delight 400 for reading. Unknown facts stay visibly bracketed."
+    ],
+    "rules": [
+      { "name": "The Ink-on-Blue Rule", "body": "(Both worlds.) Text on Abode Blue is always Ink, never white. This covers the Annual's blue field, the Listing's Reserve buttons, and the shared Navbar CTA. White sits on the field only as a surface (portrait tags, the quote card).", "section": "colors" },
+      { "name": "The Deep Blue Text Rule", "body": "(Both worlds.) Blue text or a blue glyph on white is always Deep Print Blue. Abode Blue is never used as text on white.", "section": "colors" },
+      { "name": "The One Orange Word Rule", "body": "(Annual.) Signal Orange marks one word or phrase per spread, in the title. It is never a fill, a button or a border.", "section": "colors" },
+      { "name": "The Blue Reserve Rule", "body": "(Listing.) Abode Blue fills the Reserve action and nothing else on the Listing page. The CTA carries Ink text and an Ink arrow. Every other control is white, bordered, or Ink-filled.", "section": "colors" },
+      { "name": "The Revert-Layer Rule", "body": "(Both worlds.) The site's global p and h1–h3 sizes are unlayered. Inside .annual and .estate they are rolled back with revert-layer (font-size, line-height, letter-spacing, text-align), so utility classes set the type. Each world then sets its own heading leading and tracking in @layer base. Never fight the globals with !important.", "section": "typography" },
+      { "name": "The No Faux-Bold Rule", "body": "(Both worlds.) Delight ships only at 400. Never apply a bold weight to it. Set the text in Agrandir 700 instead.", "section": "typography" },
+      { "name": "The Naira Sign Rule", "body": "(Listing.) Neither brand font contains the naira sign (U+20A6). Every price renders through the EstatePrice component, which swaps each ₦ for a drawn SVG sign matched to Agrandir Bold's N. A raw ₦ string in markup falls back to a system face and is a defect.", "section": "typography" },
+      { "name": "The Folio Rule", "body": "(Annual.) Chapter numbers live in the page foot, the contents list and the chapter rail. They are never set as a label above a title.", "section": "layout" },
+      { "name": "The Bracket Rule", "body": "(Listing.) A fact the client has not confirmed renders as a visible bracketed placeholder in the data file (\"[₦ —]\", \"[— min]\", \"[Confirm]\"). Never invent a price, travel time, title or count, and never hide an empty field.", "section": "layout" },
+      { "name": "The Paper Rule", "body": "(Both worlds.) A shadow means an object that floats (a page, print, portrait, frame, card or chip). Flat type, rules, tiles and sections never carry one.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do wrap Annual surfaces in .annual and Listing surfaces in .estate, and use each wrapper's custom properties rather than raw hex.",
+      "Do set text on Abode Blue (#05aaff) in Ink (#102536), in both worlds.",
+      "Do use Deep Print Blue (#0072b0) for blue text and glyphs on white, in both worlds.",
+      "Do mark exactly one word per Annual spread in Signal Orange (#ff4f01), inside the title.",
+      "Do end each Annual chapter with a folio row and put chapter numbers there.",
+      "Do render every Listing price through EstatePrice so the naira sign is drawn, not typed.",
+      "Do keep unconfirmed estate facts as visible [bracketed] placeholders until the client confirms them.",
+      "Do make Reserve on AbodeFlex the only Abode Blue control on a Listing page, with Ink text.",
+      "Do keep each world's one motion idea still under reduced motion (plane drift in the Annual, the price settle and bar slide in the Listing)."
+    ],
+    "donts": [
+      "Don't put white text on Abode Blue (#05aaff), on a field, a button or the Navbar CTA.",
+      "Don't set numbered or tracked uppercase labels above titles. Uppercase labels belong to mastheads, feet, captions, fact terms and data headers.",
+      "Don't bold Delight. Switch to Agrandir 700.",
+      "Don't use Signal Orange as a fill, border or button colour.",
+      "Don't fake a member photo with stock or AI imagery. Use the pending mount.",
+      "Don't type a raw ₦ in Listing markup, or invent a price, travel time or title to fill a placeholder.",
+      "Don't carry Annual devices (folios, prints, drift, the blue field) onto the Listing, or Listing devices onto the Annual.",
+      "Don't apply either world to routes outside its scope: the Annual is /ownership-network only, and the Listing is /aviation-city and /camelot only."
+    ]
+  }
+}
