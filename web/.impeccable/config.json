@@ -1,0 +1,206 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/apply-first.html"
+        ],
+        "createdAt": "2026-12-28T15:40:00.795Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/network-map.html"
+        ],
+        "createdAt": "2026-12-28T15:40:02.443Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/fight-bill.html"
+        ],
+        "createdAt": "2026-12-28T15:40:04.511Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/fight-bill.html"
+        ],
+        "createdAt": "2026-12-28T15:40:06.926Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/annual.html"
+        ],
+        "createdAt": "2026-12-28T15:40:09.287Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/lounge.html"
+        ],
+        "createdAt": "2026-12-28T15:40:11.336Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/blue-field.html"
+        ],
+        "createdAt": "2026-12-28T15:40:13.234Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/blue-field.html"
+        ],
+        "createdAt": "2026-12-28T15:40:14.948Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-12-28T15:40:16.845Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/network-map.html"
+        ],
+        "createdAt": "2026-12-28T15:40:19.541Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/fight-bill.html"
+        ],
+        "createdAt": "2026-12-28T15:40:21.891Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/apply-first.html"
+        ],
+        "createdAt": "2026-12-28T15:40:24.200Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/trophy-cabinet.html"
+        ],
+        "createdAt": "2026-12-28T15:40:26.437Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/ladder.html"
+        ],
+        "createdAt": "2026-12-28T15:40:28.827Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/annual.html"
+        ],
+        "createdAt": "2026-12-28T15:40:45.457Z",
+        "reason": "Claude: decision-round sketch, never shipped; the masthead is the annual's running head, kept by the finish reviewer"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/annual.html"
+        ],
+        "createdAt": "2026-12-28T15:41:08.356Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/apply-first.html"
+        ],
+        "createdAt": "2026-12-28T15:41:09.747Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/blue-field.html"
+        ],
+        "createdAt": "2026-12-28T15:41:11.469Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-12-28T15:41:13.605Z",
+        "reason": "Claude: decision-round sketch, never shipped; superseded by the built pages"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "agrandirr",
+        "files": [
+          ".impeccable/mocks/decision/annual.html"
+        ],
+        "createdAt": "2026-12-28T15:50:45.322Z",
+        "reason": "Claude: decision-round sketch, never shipped; 'AgrandirR' is the sketch's local alias for Agrandir Regular, which DESIGN.md already declares"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "agr",
+        "files": [
+          ".impeccable/mocks/decision/estate-survey-sheet.html"
+        ],
+        "createdAt": "2026-12-28T18:10:14.345Z",
+        "reason": "Claude: decision-round sketch, never shipped; AgR is the sketch alias for Agrandir Regular"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/estate-listing.html"
+        ],
+        "createdAt": "2026-12-28T18:10:15.272Z",
+        "reason": "Claude: decision-round sketch, never shipped"
+      }
+    ]
+  }
+}

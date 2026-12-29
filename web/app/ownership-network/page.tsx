@@ -2,18 +2,7 @@ import type { Metadata } from "next";
 import { ContactSection } from "@/components/ContactSection";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
-import {
-  OwnershipNetworkAssociatesGallerySection,
-  OwnershipNetworkFaqSection,
-  OwnershipNetworkGrowthStructureSection,
-  OwnershipNetworkApplySection,
-  OwnershipNetworkMembersExperienceSection,
-  OwnershipNetworkHeroSection,
-  OwnershipNetworkInsideNetworkSection,
-  OwnershipNetworkTestimonialsSection,
-  OwnershipNetworkWelcomesSection,
-  OwnershipNetworkWhySection,
-} from "@/features/ownership-network";
+import { OwnershipNetworkAnnualPage } from "@/features/ownership-network";
 
 export const metadata: Metadata = {
   title: "Ownership Network — Jeffrey Itepu",
@@ -38,21 +27,12 @@ export const metadata: Metadata = {
 
 export default function OwnershipNetworkPage() {
   return (
-    <div className="min-h-screen overflow-x-hidden bg-[#FFFBFC]">
+    <div className="min-h-screen overflow-x-hidden bg-[#E9EEF2]">
       <Navbar />
 
-      <main className="w-full overflow-x-clip pt-24 sm:pt-28 lg:pt-32">
-        <OwnershipNetworkHeroSection />
+      <main className="w-full overflow-x-clip">
+        <OwnershipNetworkAnnualPage />
         <div className="bg-white">
-          <OwnershipNetworkWhySection />
-          <OwnershipNetworkMembersExperienceSection />
-          <OwnershipNetworkWelcomesSection />
-          <OwnershipNetworkTestimonialsSection />
-          <OwnershipNetworkAssociatesGallerySection />
-          <OwnershipNetworkInsideNetworkSection />
-          <OwnershipNetworkFaqSection />
-          <OwnershipNetworkApplySection />
-          <OwnershipNetworkGrowthStructureSection />
           <ContactSection />
         </div>
       </main>

@@ -173,6 +173,160 @@ html {
   --color-abode-orange: #05aaff;
 }
 
+/* Ownership Annual — the yearbook world used by /ownership-network only (estates use .estate below).
+   Isolates from the marketing heading/paragraph defaults and themes browser surfaces. */
+.annual {
+  --annual-ink: #102536;
+  --annual-ink-soft: #4b5d6b;
+  --annual-mute: #5b6b78;
+  --annual-table: #e9eef2;
+  --annual-page: #ffffff;
+  --annual-rule: #d5dee5;
+  --annual-blue: #05aaff;
+  --annual-blue-text: #0072b0;
+  --annual-orange: #ff4f01;
+  --annual-lounge: #0d1c28;
+  --annual-lounge-soft: #a9bccb;
+  color: var(--annual-ink);
+  text-align: left;
+}
+
+/* The global p / h1–h3 rules above are unlayered, so they beat every Tailwind utility.
+   Inside .annual, roll those properties back to the cascade layers (Tailwind's base and
+   utilities) so classes on the element apply without !important. */
+.annual p,
+.annual h1,
+.annual h2,
+.annual h3,
+.estate p,
+.estate h1,
+.estate h2,
+.estate h3 {
+  font-size: revert-layer;
+  line-height: revert-layer;
+  letter-spacing: revert-layer;
+  text-align: revert-layer;
+}
+
+@layer base {
+  .annual h1,
+  .annual h2,
+  .annual h3 {
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .estate h1,
+  .estate h2,
+  .estate h3 {
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+}
+
+/* Estate listing — the shared template for /aviation-city and /camelot */
+.estate {
+  --estate-ink: #102536;
+  --estate-ink-soft: #4b5d6b;
+  --estate-mute: #5b6b78;
+  --estate-rule: #d5dee5;
+  --estate-hairline: #e6ecf2;
+  --estate-wash: #f4f7f9;
+  --estate-blue: #05aaff;
+  --estate-blue-hover: #0499e5;
+  --estate-blue-text: #0072b0;
+  --estate-orange-text: #c73d00;
+  color: var(--estate-ink);
+  text-align: left;
+}
+
+.estate ::selection {
+  background: rgba(5, 170, 255, 0.28);
+  color: var(--estate-ink);
+}
+
+.estate :focus-visible {
+  outline: 2px solid var(--estate-blue-text);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.estate .estate-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* the price card's figure settles in when the plot size changes */
+@keyframes estate-price-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.estate .estate-price-in {
+  animation: estate-price-in 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .estate .estate-price-in {
+    animation: none;
+  }
+}
+
+.annual ::selection {
+  background: rgba(5, 170, 255, 0.28);
+  color: var(--annual-ink);
+}
+
+.annual :focus-visible {
+  outline: 2px solid var(--annual-blue-text);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.annual .annual-lounge :focus-visible {
+  outline-color: var(--annual-blue);
+}
+
+.annual .annual-folio {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The shared RegistrationForm hard-codes #05AAFF, which carries white text at 2.6:1.
+   Inside the lounge's invitation card, re-ink it: ink fills, deep blue for blue text. */
+.annual .annual-lounge .bg-\[\#05AAFF\] {
+  background-color: var(--annual-ink);
+}
+.annual .annual-lounge .hover\:bg-\[\#0499E5\]:hover {
+  background-color: #1b3a52;
+}
+.annual .annual-lounge .bg-\[\#05AAFF\]\/10 {
+  background-color: rgb(0 114 176 / 0.1);
+}
+.annual .annual-lounge .text-\[\#05AAFF\] {
+  color: var(--annual-blue-text);
+}
+.annual .annual-lounge .border-\[\#05AAFF\] {
+  border-color: var(--annual-ink);
+}
+.annual .annual-lounge [data-slot="radio-group-item"] {
+  border-color: rgb(0 114 176 / 0.6);
+}
+.annual .annual-lounge [data-slot="radio-group-item"][data-state="checked"] {
+  border-color: var(--annual-blue-text);
+}
+.annual .annual-lounge [data-slot="radio-group-indicator"] svg {
+  fill: var(--annual-blue-text);
+}
+
 /* Admin ledger — isolate from marketing heading centering */
 .admin-ledger {
   text-align: left;
